@@ -1,1 +1,0 @@
-![img1](helloProduct/img/0. Get full list of products.PNG)
